@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "apps": {
+  "com.gen5w.holdthedoor": {
+   "package": "com.gen5w.holdthedoor",
+   "versionCode": 62,
+   "versionName": "5.12",
+   "apk": "HoldTheDoor.apk",
+   "sha256": "ca68fd3d23fde22cd316f0cac31baee0e7ea8089497e8323c7cd439b9a4976ca",
+   "size": 94402,
+   "pkg": "HoldTheDoor-package.zip",
+   "pkgSha256": "9da4cf0a2dc9bed0218758e07bc3702d9686a6f0283553d895abb9e40867a584",
+   "pkgSize": 114032
+  },
+  "com.gen5w.drivelink": {
+   "package": "com.gen5w.drivelink",
+   "versionCode": 10,
+   "versionName": "0.9.1",
+   "apk": "DriveModeLink.apk",
+   "sha256": "0f4f39f6a6a21190f97aaa84eea51542db19a59265d5486d696181f4542d1fd1",
+   "size": 24837,
+   "pkg": "DriveModeLink-package.zip",
+   "pkgSha256": "602394fd3c95e6a6f7f1d317bbbd8d2a43edac560b31ae7a761839117a690920",
+   "pkgSize": 33185
+  }
+ },
+ "packages": [
+  {
+   "id": "deflight.browser",
+   "name": "Gen5W Web Browser",
+   "version": "1.0.1",
+   "androidPackage": "com.deflight.browser",
+   "path": "packages/deflight.browser-1.0.1-nodep.zip",
+   "size": 66209401,
+   "sha256": "f5719e0da91a54916fb55146b57bb70d61f6514fb4ff094d57772ee9438c96a9"
+  },
+  {
+   "id": "deflight.yt.app",
+   "name": "Gen5W YouTube App",
+   "version": "1.0.0",
+   "androidPackage": "com.deflight.yt.app",
+   "path": "packages/deflight.yt.app-1.0.0-nodep.zip",
+   "size": 64652012,
+   "sha256": "2b78bebf436d7d6ad4501f9a263fbc5d1ff4689673519028f5f0cfef298e92e0"
+  }
+ ]
+}
