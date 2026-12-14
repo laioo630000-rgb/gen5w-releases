@@ -3,14 +3,14 @@
  "apps": {
   "com.gen5w.holdthedoor": {
    "package": "com.gen5w.holdthedoor",
-   "versionCode": 62,
-   "versionName": "5.12",
+   "versionCode": 63,
+   "versionName": "5.13",
    "apk": "HoldTheDoor.apk",
-   "sha256": "ca68fd3d23fde22cd316f0cac31baee0e7ea8089497e8323c7cd439b9a4976ca",
-   "size": 94402,
+   "sha256": "eec8e259b6e0ce1fb0740833d3686402b11ebc3526aa96909e8ccbf0682a0c1e",
+   "size": 94432,
    "pkg": "HoldTheDoor-package.zip",
-   "pkgSha256": "9da4cf0a2dc9bed0218758e07bc3702d9686a6f0283553d895abb9e40867a584",
-   "pkgSize": 114032
+   "pkgSha256": "8c64d7bc2646a2b1aa5a7eeedab547911c12b2bcc27e573ec84a838f7655aa6d",
+   "pkgSize": 114039
   },
   "com.gen5w.drivelink": {
    "package": "com.gen5w.drivelink",
@@ -42,6 +42,15 @@
    "path": "packages/deflight.yt.app-1.0.0-nodep.zip",
    "size": 64652012,
    "sha256": "2b78bebf436d7d6ad4501f9a263fbc5d1ff4689673519028f5f0cfef298e92e0"
+  },
+  {
+   "id": "hmgapi",
+   "name": "HMG-API",
+   "version": "1.1.0",
+   "androidPackage": "hmgapi.app",
+   "path": "packages/hmgapi-1.1.0-nemesis-package.zip",
+   "size": 840952,
+   "sha256": "bcc5322965e4f1e0859a45a7adc0d7df09fca60d5c236ad7cbc1daf1e0d341ae"
   }
  ]
 }
